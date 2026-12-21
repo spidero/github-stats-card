@@ -1,13 +1,13 @@
 # Usage of spidero/github-stats-card
 
-Updated: 2026-12-15
+Updated: 2026-12-21
 
 ## Traffic
 
 | | Last 14 days | Unique (sum of daily) | Since 2026-10-29 |
 |---|--:|--:|--:|
-| Views | 4 | 2 | 152 |
-| Clones | 102 | 77 | 760 |
+| Views | 4 | 3 | 154 |
+| Clones | 123 | 88 | 834 |
 
 Clones include bots, scanners and CI checkouts; they are not users.
 
@@ -18,7 +18,6 @@ Stars: **1**, forks: **0**
 | Source | Views | Unique |
 |---|--:|--:|
 | github.com | 1 | 1 |
-| skwarna.eu | 1 | 1 |
 
 ## Repositories referencing the project (code search)
 

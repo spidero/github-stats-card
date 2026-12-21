@@ -183,17 +183,40 @@
     "2026-12-13": {
       "count": 14,
       "uniques": 11
+    },
+    "2026-12-14": {
+      "count": 11,
+      "uniques": 8
+    },
+    "2026-12-15": {
+      "count": 20,
+      "uniques": 11
+    },
+    "2026-12-16": {
+      "count": 15,
+      "uniques": 12
+    },
+    "2026-12-17": {
+      "count": 2,
+      "uniques": 2
+    },
+    "2026-12-18": {
+      "count": 3,
+      "uniques": 3
+    },
+    "2026-12-19": {
+      "count": 12,
+      "uniques": 9
+    },
+    "2026-12-20": {
+      "count": 11,
+      "uniques": 8
     }
   },
   "referrers": [
     {
       "count": 1,
       "referrer": "github.com",
-      "uniques": 1
-    },
-    {
-      "count": 1,
-      "referrer": "skwarna.eu",
       "uniques": 1
     }
   ],
@@ -385,6 +408,34 @@
     "2026-12-13": {
       "count": 0,
       "uniques": 0
+    },
+    "2026-12-14": {
+      "count": 0,
+      "uniques": 0
+    },
+    "2026-12-15": {
+      "count": 0,
+      "uniques": 0
+    },
+    "2026-12-16": {
+      "count": 0,
+      "uniques": 0
+    },
+    "2026-12-17": {
+      "count": 0,
+      "uniques": 0
+    },
+    "2026-12-18": {
+      "count": 0,
+      "uniques": 0
+    },
+    "2026-12-19": {
+      "count": 0,
+      "uniques": 0
+    },
+    "2026-12-20": {
+      "count": 2,
+      "uniques": 2
     }
   }
 }
