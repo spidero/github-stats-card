@@ -1,13 +1,13 @@
 # Usage of spidero/github-stats-card
 
-Updated: 2026-12-21
+Updated: 2026-12-28
 
 ## Traffic
 
 | | Last 14 days | Unique (sum of daily) | Since 2026-10-29 |
 |---|--:|--:|--:|
-| Views | 4 | 3 | 154 |
-| Clones | 123 | 88 | 834 |
+| Views | 3 | 3 | 155 |
+| Clones | 143 | 100 | 914 |
 
 Clones include bots, scanners and CI checkouts; they are not users.
 
